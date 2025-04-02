@@ -27,6 +27,8 @@
 ## From `Types.ts`
 
 - var `KTypes` is now a class
+- function `toWrapper` is now a static method from the class `KTypes`
+- function `isPrimitive` is now a static method from the class `KTypes`
 - var `Types` is now an enum
 
 ## From `Utils.ts`
