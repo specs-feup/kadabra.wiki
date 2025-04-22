@@ -2,53 +2,62 @@
 
 ## From `Factory.ts`
 
-- function `GetOrNewClass` is now called `getOrNewClass`
-- function `NewClass` is now called `newClass`
-- function `GenerateFunctionalInterface` is now called `generateFunctionalInterface`
+- aspectdef `GetOrNewClass` is now function `getOrNewClass` and returns a value of type `Class` instead of an object with that single value as a property
+- aspectdef `NewClass` is now function `newClass` and returns a value of type `Class` instead of an object with that single value as a property
+- aspectdef `GenerateFunctionalInterface` is now called `generateFunctionalInterface`
+- function `Mod` is now a class
+
+## From `KadabraAst.ts`
+
+- var `KadabraAst` is now a class
+
+## From `KadabraNodes.ts`
+
+- var `KadabraNodes` is now a class
 
 ## From `Metrics.ts`
 
-- function `Main` is now called `main`
-- function `Extract` is now called `extract`
-- function `merge` is now called `mergeReports`
-- function `ReportType` is now called `reportType`
-- function `ReportMethod` is now called `reportMethod`
-- function `ProcessBody` is now called `processBody`
-- function `ProcessStatement` is now called `processStatement`
+- aspectdef `Main` is now function `main`
+- aspectdef `Extract` is now function `extract` and is no longer exported
+- function `merge` is now called `mergeReports` and is no longer exported
+- aspectdef `ReportType` is now function `reportType` and is no longer exported
+- aspectdef `ReportMethod` is now function `reportMethod` and is no longer exported
+- aspectdef `ProcessBody` is now function `processBody` and is no longer exported
+- aspectdef `ProcessStatement` is now function `processStatement` and is no longer exported
+- function `toCSVLine` no longer exists
+- aspectdefs `ProcessBodyFrom`, `ProcessIfElse` and `ProcessSwitch` no longer exist
 - Created 3 interfaces for the metrics: `MetricsReport`, `TypeReport` and `MethodReport`
-- Eliminated 3 functions that were internally called: `ProcessBodyFrom`, `ProcessIfElse` and `ProcessSwitch`
 
 ## From `Transform.ts`
 
-- function `ExtractToField` is now called `extractToField`
-- function `NewMappingClass` is now called `newMappingClass`
-- function `NewFunctionalMethodCaller2` is now called `newFunctionalMethodCaller`
+- aspectdef `ExtractToField` is now function `extractToField`
+- aspectdef `NewMappingClass` is now function `newMappingClass` and all parameters except the last (`target`) are mandatory
+- aspectdef `NewFunctionalMethodCaller2` is now function `newFunctionalMethodCaller`
 
 ## From `Types.ts`
 
 - var `KTypes` is now a class
-- function `toWrapper` is now a static method from the class `KTypes`
-- function `isPrimitive` is now a static method from the class `KTypes`
+- var `PRIMITIVE_TYPES` is now a const
 - var `Types` is now an enum
 
 ## From `Utils.ts`
 
-- function `ShowAST` is now called `showAST`
-- function `ConvertPrimitive` is now called `convertPrimitive`
-- function `PrintOnMain` is now called `printOnMain2`
-- function `BeforeExitMain` is now called `beforeExitMain`
-- function `BeforeExit` is now called `beforeExit`
-- function `APINames` is now called `getAPINames`
-- function `IntegerProperty` is now called `integerProperty`
-- function `GetMethod` is now called `getMethod`
-- function `GetClass` is now called `getClass`
-- Eliminated function `selectMethods`
+- aspectdef `ShowAST` is now function `showAST`
+- aspectdef `ConvertPrimitive` is now function `convertPrimitive`
+- aspectdef `PrintOnMain` is now function `printOnMain2`
+- aspectdef `BeforeExitMain` is now function `beforeExitMain`
+- aspectdef `BeforeExit` is now function `beforeExit`
+- aspectdef `APINames` is now function `getAPINames`
+- aspectdef `IntegerProperty` is now function `integerProperty`
+- aspectdef `GetMethod` is now function `getMethod`
+- aspectdef `GetClass` is now function `getClass`
+- function `selectMethods` no longer exists
 
 ## From `monitor/Counter.ts`
 
-- function `NewCounter` now returns an object without the property `$counter`, as the value being returned was never initialized
-- functions `GetCountingMonitor` and `NewCountingMonitor` now return a value of type `Class` instead of an object with that single value as a property
+- aspectdef `NewCounter` now returns an object without the property `$counter`, as the value being returned was never initialized
+- aspectdef `GetCountingMonitor` and `NewCountingMonitor` now return a value of type `Class` instead of an object with that single value as a property
 
 ## From `monitor/CounterList.ts`
 
-- functions `GetCountingMonitorList` and `NewCountingMonitorList` now return a value of type `Class` instead of an object with that single value as a property
+- aspectdef `GetCountingMonitorList` and `NewCountingMonitorList` now return a value of type `Class` instead of an object with that single value as a property
